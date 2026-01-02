@@ -1,0 +1,13 @@
+(kicad_sch
+	(version 20250114)
+	(generator "eeschema")
+	(generator_version "9.0")
+	(uuid "176f520a-3a77-4c57-bcec-9ac2ff388162")
+	(paper "A4")
+	(title_block
+		(title "SpectraBase")
+		(rev "v0.1")
+		(company "CH Microeletronics")
+	)
+	(lib_symbols)
+)

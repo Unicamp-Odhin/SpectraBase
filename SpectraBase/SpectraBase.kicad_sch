@@ -1,0 +1,272 @@
+(kicad_sch
+	(version 20250114)
+	(generator "eeschema")
+	(generator_version "9.0")
+	(uuid "bafbbbd8-b534-449d-8c6a-6ea3ff5d8c95")
+	(paper "A4")
+	(title_block
+		(title "SpectraBase")
+		(date "2026-01-01")
+		(rev "v0.1")
+		(company "CH Microeletronics")
+	)
+	(lib_symbols)
+	(sheet
+		(at 138.43 16.51)
+		(size 35.56 24.13)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0.0000)
+		)
+		(uuid "43eebec2-c9d1-49d4-8f25-990609ba7aa6")
+		(property "Sheetname" "IOs"
+			(at 138.43 15.7984 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "ios.kicad_sch"
+			(at 138.43 41.2246 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "SpectraBase"
+				(path "/bafbbbd8-b534-449d-8c6a-6ea3ff5d8c95"
+					(page "5")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 62.23 16.51)
+		(size 35.56 24.13)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0.0000)
+		)
+		(uuid "7d190a4a-4933-4d32-94a6-be348134146f")
+		(property "Sheetname" "Power"
+			(at 62.23 15.7984 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "power.kicad_sch"
+			(at 62.23 41.2246 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "SpectraBase"
+				(path "/bafbbbd8-b534-449d-8c6a-6ea3ff5d8c95"
+					(page "3")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 101.6 16.51)
+		(size 34.29 24.13)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0.0000)
+		)
+		(uuid "7e70af1e-8fcf-4a2c-a573-b363014cfacf")
+		(property "Sheetname" "Ethernet"
+			(at 101.6 15.7984 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "ethernet.kicad_sch"
+			(at 101.6 41.2246 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "SpectraBase"
+				(path "/bafbbbd8-b534-449d-8c6a-6ea3ff5d8c95"
+					(page "4")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 16.51 16.51)
+		(size 40.64 24.13)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0.0000)
+		)
+		(uuid "a7cdf326-b23e-4b30-b457-f2458368c60b")
+		(property "Sheetname" "fpga_module"
+			(at 16.51 15.7984 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "fpga_module.kicad_sch"
+			(at 16.51 41.2246 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "SpectraBase"
+				(path "/bafbbbd8-b534-449d-8c6a-6ea3ff5d8c95"
+					(page "2")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 177.8 16.51)
+		(size 31.75 24.13)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0.0000)
+		)
+		(uuid "e344b5cf-0aa9-463e-9794-38b2ded5586a")
+		(property "Sheetname" "jtag"
+			(at 177.8 15.7984 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "jtag.kicad_sch"
+			(at 177.8 41.2246 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "SpectraBase"
+				(path "/bafbbbd8-b534-449d-8c6a-6ea3ff5d8c95"
+					(page "6")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 213.36 16.51)
+		(size 30.48 24.13)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0.0000)
+		)
+		(uuid "e3b02b4a-b92d-4ac0-80b9-93b2df83cf6d")
+		(property "Sheetname" "sdcard"
+			(at 213.36 15.7984 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "sdcard.kicad_sch"
+			(at 213.36 41.2246 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "SpectraBase"
+				(path "/bafbbbd8-b534-449d-8c6a-6ea3ff5d8c95"
+					(page "7")
+				)
+			)
+		)
+	)
+	(sheet_instances
+		(path "/"
+			(page "1")
+		)
+	)
+	(embedded_fonts no)
+)
